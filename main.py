@@ -8,7 +8,7 @@ import asyncio
 from vkbottle import Bot
 from config import BOT_TOKEN
 from utils.logger import logger
-from handlers import start, echo
+from handlers import start, echo, content
 
 async def main():
     """Основная функция запуска бота"""
@@ -21,8 +21,10 @@ async def main():
 
     # Регистрируем все обработчики
     await start.register_handlers(bot)
+    # await content.register_handlers(bot)
     await echo.register_handlers(bot)
-
+    
+    
     logger.info("✅ Все обработчики зарегистрированы")
     logger.info("🤖 Бот запущен и слушает сообщения...")
 

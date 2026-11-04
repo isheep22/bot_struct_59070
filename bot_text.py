@@ -28,3 +28,11 @@ GREETING_WORDS = [
     "добрый день",
     "добрый вечер",
 ]
+
+
+TEXT_ONLY = "Текста нет."
+ATTACHMENTS_COUNT = "Текст: {text}\nКоличество вложений: {count}"
+NO_ATTACHMENTS = "Пришли фотографию, документ или стикер!"
+THIS_IS_PHOTO = "Это фотография"
+THIS_IS_DOC = "Это документ"
+THIS_IS_STICKER = "Это стикер"
