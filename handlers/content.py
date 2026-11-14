@@ -14,10 +14,11 @@ async def register_handlers(bot: Bot):
     async def passport_handler(message: Message):
         # Защита от команд с "/"
         if message.text and message.text.startswith("/"):
-            return
+            return False
 
         if not message.attachments:
-            return
+            logger.info("--- СООБЩЕНИЕ ДОШЛО ДО CONTENT (текст без вложений) ---")
+            return False
         
         
         # Берём первое вложение и смотрим его тип

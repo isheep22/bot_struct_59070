@@ -25,6 +25,7 @@ async def register_handlers(bot: Bot):
 
     @bot.on.message()
     async def main_handler(message: Message):
+        print("--- ECHO РАБОТАЕТ ---")
         # Приводим текст к нижнему регистру и убираем пробелы по краям
         text = (message.text or "").lower().strip()
 

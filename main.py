@@ -20,6 +20,7 @@ async def main():
     logger.info(f"Token: {BOT_TOKEN[:20]}...")
 
     # Регистрируем все обработчики
+    
     await start.register_handlers(bot)
     # await content.register_handlers(bot)
     await echo.register_handlers(bot)
