@@ -21,6 +21,10 @@ def get_main_keyboard():
 
     return keyboard.get_json()
 
+
+
+
+
 def get_payload_keyboard():
     """Inline-клавиатура с payload для кнопок меню"""
     keyboard = Keyboard(inline=True)
