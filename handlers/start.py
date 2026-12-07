@@ -13,10 +13,11 @@ from vkbottle.bot import Bot, Message
 import bot_text
 from utils.logger import logger
 
+
 async def register_handlers(bot: Bot):
     """Регистрирует обработчики команд"""
 
-    @bot.on.message(text="Привет")
+    @bot.on.message(text="начать")
     async def hello_handler(message: Message):
         logger.info(f"Пользователь {message.from_id} поздоровался")
         await message.answer(bot_text.HELLO_MESSAGE)

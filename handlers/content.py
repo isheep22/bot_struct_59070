@@ -9,7 +9,7 @@ from vkbottle.bot import Bot, Message
 from vkbottle import EMPTY_KEYBOARD
 import bot_text
 from utils.logger import logger
-from keyboards.main_kb import get_main_keyboard
+# from keyboards.main_kb import get_main_keyboard
 from vkbottle.bot import Bot, Message
 import bot_text
 from utils.logger import logger
