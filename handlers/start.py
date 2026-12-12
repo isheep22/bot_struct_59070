@@ -22,12 +22,12 @@ async def register_handlers(bot: Bot):
         logger.info(f"Пользователь {message.from_id} поздоровался")
         await message.answer(bot_text.HELLO_MESSAGE)
 
-    @bot.on.message(text="Помощь")
+    @bot.on.message(text="помощь")
     async def help_handler(message: Message):
         logger.info(f"Пользователь {message.from_id} вызвал /help")
         await message.answer(bot_text.HELP_MESSAGE)
 
-    @bot.on.message(text="Мой ID")
+    @bot.on.message(text="мой ID")
     async def id_handler(message: Message):
         
         user_id = message.from_id
