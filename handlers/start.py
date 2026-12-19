@@ -14,8 +14,24 @@ import bot_text
 from utils.logger import logger
 
 
+BAD_WORDS = {"спам", "реклама", "оскорбление", "дурак"}
+
+
+def bad_words(message: Message) -> bool:
+    text = (message.text or "").lower()
+    return any(word in text for word in BAD_WORDS)
+
+
+
+
 async def register_handlers(bot: Bot):
     """Регистрирует обработчики команд"""
+
+
+    @bot.on.message(func=bad_words)
+    async def hello_handler(message: Message):
+        await message.answer("пожалуйста не используй плохие слова")    
+
 
     @bot.on.message(text="начать")
     async def hello_handler(message: Message):
