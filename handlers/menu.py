@@ -5,7 +5,6 @@ sys.path.append(str(Path(__file__).parent.parent))
 
 from vkbottle.bot import Bot, Message
 from utils.logger import logger
-from keyboards.keyboards2_0 import get_menu_keyboard
 from vkbottle import GroupEventType
 from vkbottle.bot import MessageEvent
 

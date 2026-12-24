@@ -13,9 +13,10 @@ from vkbottle.bot import Bot, Message
 import bot_text
 from utils.logger import logger
 
+id = 1234
+
 
 BAD_WORDS = {"спам", "реклама", "оскорбление", "дурак"}
-
 
 def bad_words(message: Message) -> bool:
     text = (message.text or "").lower()
@@ -30,12 +31,16 @@ async def register_handlers(bot: Bot):
 
     @bot.on.message(func=bad_words)
     async def hello_handler(message: Message):
-        await message.answer("пожалуйста не используй плохие слова")    
+        if id == 1234:
+            await message.answer("пожалуйста не используй плохие слова")
+        else:
+            await message.answer("вы не достоины")
 
 
     @bot.on.message(text="начать")
     async def hello_handler(message: Message):
         logger.info(f"Пользователь {message.from_id} поздоровался")
+        
         await message.answer(bot_text.HELLO_MESSAGE)
 
     @bot.on.message(text="помощь")

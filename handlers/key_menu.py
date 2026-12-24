@@ -20,7 +20,6 @@ async def register_handlers(bot: Bot):
         
     @bot.on.message(payload={"cluch": "rules"})
     async def rules_payload(message: Message):
-
         await message.answer("Правила чата:\n1. Не спамить\n2. Не оскорблять")
 
     # Ловим кнопку "Помощь" по payload

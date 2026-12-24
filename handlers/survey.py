@@ -87,3 +87,16 @@ async def register_handlers(bot: Bot):
 
         # Завершаем анкету
         await bot.state_dispenser.delete(message.peer_id)
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+
+

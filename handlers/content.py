@@ -14,20 +14,18 @@ from vkbottle.bot import Bot, Message
 import bot_text
 from utils.logger import logger
 
+
+def has_attachments(message: Message) -> bool:
+    """Сработает только если в сообщении есть вложения"""
+    return bool(message.attachments)
+
+
+
 async def register_handlers(bot: Bot):
     
 
-    @bot.on.message()
+    @bot.on.message(func=has_attachments)
     async def passport_handler(message: Message):
-        # Защита от команд с "/"
-        if message.text and message.text.startswith("/"):
-            return 
-
-        # if not message.attachments:
-        #     logger.info("--- СООБЩЕНИЕ ДОШЛО ДО CONTENT (текст без вложений) ---")
-        #     return False
-        
-        
         # Берём первое вложение и смотрим его тип
         attachment = message.attachments[0]
 

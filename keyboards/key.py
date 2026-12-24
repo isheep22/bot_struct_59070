@@ -20,7 +20,7 @@ def get_menu():
     
     keyboard.row()
     
-    keyboard.add(Text("🥲😏🙄помощь🥲😏🙄", payload={"cluch": "rules"}), color=KeyboardButtonColor.PRIMARY)
+    keyboard.add(Text("помощь", payload={"cluch": "rules"}), color=KeyboardButtonColor.PRIMARY)
     keyboard.add(Text("Помощь", payload={"action": "help"}), color=KeyboardButtonColor.SECONDARY)
 
     # Второй ряд 
